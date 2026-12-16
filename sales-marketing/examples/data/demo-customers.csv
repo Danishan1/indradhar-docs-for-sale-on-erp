@@ -1,0 +1,5 @@
+Code,Name,Type,Country,GST / Tax ID,Billing Address,Shipping Address,Payment Terms (Days),Credit Limit
+DEMO-C001,DEMO Northwind Fashion GmbH,CUSTOMER,Germany,,"Demo Strasse 1, 20095 Hamburg, Germany","Demo Strasse 1, 20095 Hamburg, Germany",60,2500000
+DEMO-C002,DEMO Coral Bay Retail Pvt Ltd,CUSTOMER,India,27AAAAA0000A1Z5,"12 Demo Road, Andheri, Mumbai, Maharashtra 400053","12 Demo Road, Andheri, Mumbai, Maharashtra 400053",45,1500000
+DEMO-C003,DEMO Meadow Lane Stores,CUSTOMER,India,29AAAAA0000A1Z5,"8 Demo Layout, Indiranagar, Bengaluru, Karnataka 560038","8 Demo Layout, Indiranagar, Bengaluru, Karnataka 560038",30,1000000
+DEMO-C004,DEMO Urban Loom Boutiques,CUSTOMER,India,33AAAAA0000A1Z5,"21 Demo Street, T Nagar, Chennai, Tamil Nadu 600017","21 Demo Street, T Nagar, Chennai, Tamil Nadu 600017",30,1000000
